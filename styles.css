@@ -505,6 +505,9 @@ section { position: relative; }
 }
 .foot p { margin: 0; }
 .foot p span { color: var(--honey); padding: 0 0.3em; }
+.foot-copy { display: flex; flex-wrap: wrap; align-items: center; gap: 0.35rem 1.2rem; }
+.foot .concept { color: var(--bone-dim); }
+.foot .concept a { color: var(--bone); border-bottom-color: var(--line); }
 .foot a { border-bottom: 1px solid transparent; transition: border-color 0.3s; }
 .foot a:hover { border-color: currentColor; color: var(--bone); }
 
